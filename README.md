@@ -5,7 +5,7 @@ This is a PCB that uses an NFC antenna to power an LED and chip. The chip can be
 
 <img width="658" height="329" alt="Screenshot 2026-12-17 223337" src="https://github.com/user-attachments/assets/930c4bfe-69ee-41e6-b438-fe60f49a7122" />
 
-# Bill of Materials
+## Bill of Materials
 **Total:** $23.74
 
 | Part    | Cost |
@@ -20,6 +20,6 @@ This is a PCB that uses an NFC antenna to power an LED and chip. The chip can be
 |SMT Assembly|$0.05|
 |Nitrogen reflow soldering|$0.86|
 
-#KiCad Schematic and PCB
+## KiCad Schematic and PCB
 <img width="1056" height="838" alt="Screenshot 2026-12-17 223306" src="https://github.com/user-attachments/assets/31cf3f39-8128-4174-9bb0-467d832b778a" />
 <img width="1276" height="721" alt="Screenshot 2026-12-17 223252" src="https://github.com/user-attachments/assets/cf1e776a-b00b-44c7-853d-c27ded37843f" />
